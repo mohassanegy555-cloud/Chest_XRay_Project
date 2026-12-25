@@ -99,6 +99,16 @@ Normal: No Significant Activation
 8-Report \& GitHub
 
 
+## 📥 Download Trained Model (best_model.pth)
+
+The trained model (50 MB) is hosted on Google Drive because GitHub doesn't allow files > 25 MB.
+
+**Download Link:**
+[⬇️ Download best_model.pth from Google Drive](https://drive.google.com/file/d/1qGkikEOPPuctUtGxcL6De5WdxCRFF-zY/view?usp=drive_link)
+
+After downloading, put `best_model.pth` in the same folder as `app.py`, then run:
+```bash
+streamlit run app.py
 
 
 
