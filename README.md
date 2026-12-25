@@ -32,32 +32,25 @@ Custom CNN from Scratch for Chest X-Ray Classification using CLAHE Preprocessing
 
 
 
-\## 📁 Project Structure
-
-Chest\_XRay\_Project/
-
-├── best\_model.pth      # Trained Weights (87.48%)
-
+## 📁 Project Structure
+```
+Chest_XRay_Project/
+```
+├── best_model.pth      # Trained Weights (87.48%)
 ├── model.py            # CNN Architecture
-
 ├── train.py            # Training Code
-
 ├── app.py              # Streamlit App
-
 ├── requirements.txt    # Dependencies
 
 
 
 
 
-\## 🚀 How to Run
-
+## 🚀 How to Run
 ```bash
-
 pip install -r requirements.txt
-
 streamlit run app.py
-
+```` 
 
 
 ✨ Features
