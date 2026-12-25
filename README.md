@@ -108,7 +108,7 @@ The trained model (50 MB) is hosted on Google Drive because GitHub doesn't allow
 
 After downloading, put `best_model.pth` in the same folder as `app.py`, then run:
 ```bash
-streamlit run app.py
+streamlit run app.py```
 
 
 
